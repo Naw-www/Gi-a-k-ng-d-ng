@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Night's Drink"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppShop">
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".MainActivity" />
+        <activity android:name=".RegisterActivity" />
+        <activity android:name=".OtpVerificationActivity" />
+        <activity android:name=".HomeActivity" />
+        <activity android:name=".DetailActivity" />
+        <activity android:name=".CartActivity" />
+        <activity android:name=".ProfileActivity" />
+        <activity android:name=".EditProfileActivity" />
+        <activity android:name=".AdminActivity" />
+        <activity android:name=".AddProductActivity" />
+        <activity android:name=".UserManagementActivity" />
+        <activity android:name=".CommentManagementActivity" />
+        <activity android:name=".OrderHistoryActivity" />
+        <activity android:name=".AdminOrderManagementActivity" />
+        <activity android:name=".FavouriteActivity" />
+        <activity android:name=".PendingOrderActivity" />
+        <activity android:name=".ProductListActivity" />
+        <activity android:name=".VoucherManagementActivity" />
+        <activity android:name=".VoucherListActivity" />
+        <activity android:name=".EditVoucherActivity" />
+
+    </application>
+
+</manifest>
